@@ -47,9 +47,10 @@
             // 
             // btn_back
             // 
-            this.btn_back.Location = new System.Drawing.Point(536, 341);
+            this.btn_back.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_back.Location = new System.Drawing.Point(227, 351);
             this.btn_back.Name = "btn_back";
-            this.btn_back.Size = new System.Drawing.Size(75, 23);
+            this.btn_back.Size = new System.Drawing.Size(75, 36);
             this.btn_back.TabIndex = 29;
             this.btn_back.Text = "Back";
             this.btn_back.UseVisualStyleBackColor = true;
@@ -57,9 +58,10 @@
             // 
             // btn_save
             // 
-            this.btn_save.Location = new System.Drawing.Point(347, 341);
+            this.btn_save.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_save.Location = new System.Drawing.Point(562, 351);
             this.btn_save.Name = "btn_save";
-            this.btn_save.Size = new System.Drawing.Size(75, 23);
+            this.btn_save.Size = new System.Drawing.Size(75, 36);
             this.btn_save.TabIndex = 28;
             this.btn_save.Text = "Save";
             this.btn_save.UseVisualStyleBackColor = true;
@@ -67,110 +69,123 @@
             // 
             // txt_notel
             // 
-            this.txt_notel.Location = new System.Drawing.Point(242, 270);
+            this.txt_notel.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txt_notel.Location = new System.Drawing.Point(316, 271);
             this.txt_notel.Name = "txt_notel";
-            this.txt_notel.Size = new System.Drawing.Size(133, 20);
+            this.txt_notel.Size = new System.Drawing.Size(223, 29);
             this.txt_notel.TabIndex = 27;
             // 
             // txt_alamat
             // 
-            this.txt_alamat.Location = new System.Drawing.Point(242, 236);
+            this.txt_alamat.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txt_alamat.Location = new System.Drawing.Point(316, 237);
             this.txt_alamat.Name = "txt_alamat";
-            this.txt_alamat.Size = new System.Drawing.Size(133, 20);
+            this.txt_alamat.Size = new System.Drawing.Size(223, 29);
             this.txt_alamat.TabIndex = 26;
             // 
             // txt_nama
             // 
-            this.txt_nama.Location = new System.Drawing.Point(242, 122);
+            this.txt_nama.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txt_nama.Location = new System.Drawing.Point(316, 123);
             this.txt_nama.Name = "txt_nama";
-            this.txt_nama.Size = new System.Drawing.Size(133, 20);
+            this.txt_nama.Size = new System.Drawing.Size(223, 29);
             this.txt_nama.TabIndex = 25;
             // 
             // txt_nim
             // 
-            this.txt_nim.Location = new System.Drawing.Point(242, 86);
+            this.txt_nim.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txt_nim.Location = new System.Drawing.Point(316, 87);
             this.txt_nim.Name = "txt_nim";
-            this.txt_nim.Size = new System.Drawing.Size(133, 20);
+            this.txt_nim.Size = new System.Drawing.Size(223, 29);
             this.txt_nim.TabIndex = 24;
             this.txt_nim.TextChanged += new System.EventHandler(this.txt_nim_TextChanged);
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(189, 273);
+            this.label5.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(238, 274);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(32, 13);
+            this.label5.Size = new System.Drawing.Size(49, 21);
             this.label5.TabIndex = 23;
             this.label5.Text = "Notel";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(189, 239);
+            this.label3.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(238, 240);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(39, 13);
+            this.label3.Size = new System.Drawing.Size(64, 21);
             this.label3.TabIndex = 22;
             this.label3.Text = "Alamat";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(189, 201);
+            this.label2.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(238, 202);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(31, 13);
+            this.label2.Size = new System.Drawing.Size(50, 21);
             this.label2.TabIndex = 21;
             this.label2.Text = "Prodi";
             // 
             // cb_prodi
             // 
+            this.cb_prodi.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cb_prodi.FormattingEnabled = true;
-            this.cb_prodi.Location = new System.Drawing.Point(242, 198);
+            this.cb_prodi.Location = new System.Drawing.Point(316, 199);
             this.cb_prodi.Name = "cb_prodi";
-            this.cb_prodi.Size = new System.Drawing.Size(133, 21);
+            this.cb_prodi.Size = new System.Drawing.Size(223, 29);
             this.cb_prodi.TabIndex = 20;
             // 
             // cb_fakultas
             // 
+            this.cb_fakultas.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cb_fakultas.FormattingEnabled = true;
-            this.cb_fakultas.Location = new System.Drawing.Point(242, 159);
+            this.cb_fakultas.Location = new System.Drawing.Point(316, 160);
             this.cb_fakultas.Name = "cb_fakultas";
-            this.cb_fakultas.Size = new System.Drawing.Size(133, 21);
+            this.cb_fakultas.Size = new System.Drawing.Size(223, 29);
             this.cb_fakultas.TabIndex = 19;
             this.cb_fakultas.SelectedIndexChanged += new System.EventHandler(this.cb_fakultas_SelectedIndexChanged);
             // 
             // lbl_fak
             // 
             this.lbl_fak.AutoSize = true;
-            this.lbl_fak.Location = new System.Drawing.Point(189, 162);
+            this.lbl_fak.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_fak.Location = new System.Drawing.Point(238, 163);
             this.lbl_fak.Name = "lbl_fak";
-            this.lbl_fak.Size = new System.Drawing.Size(47, 13);
+            this.lbl_fak.Size = new System.Drawing.Size(73, 21);
             this.lbl_fak.TabIndex = 18;
             this.lbl_fak.Text = "Fakultas";
             // 
             // lbl_nama
             // 
             this.lbl_nama.AutoSize = true;
-            this.lbl_nama.Location = new System.Drawing.Point(189, 125);
+            this.lbl_nama.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_nama.Location = new System.Drawing.Point(238, 126);
             this.lbl_nama.Name = "lbl_nama";
-            this.lbl_nama.Size = new System.Drawing.Size(35, 13);
+            this.lbl_nama.Size = new System.Drawing.Size(53, 21);
             this.lbl_nama.TabIndex = 17;
             this.lbl_nama.Text = "Nama";
             // 
             // lbl_nim
             // 
             this.lbl_nim.AutoSize = true;
-            this.lbl_nim.Location = new System.Drawing.Point(189, 86);
+            this.lbl_nim.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_nim.Location = new System.Drawing.Point(238, 87);
             this.lbl_nim.Name = "lbl_nim";
-            this.lbl_nim.Size = new System.Drawing.Size(25, 13);
+            this.lbl_nim.Size = new System.Drawing.Size(40, 21);
             this.lbl_nim.TabIndex = 16;
             this.lbl_nim.Text = "Nim";
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(335, 36);
+            this.label1.Font = new System.Drawing.Font("Palatino Linotype", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(312, 23);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(124, 13);
+            this.label1.Size = new System.Drawing.Size(189, 21);
             this.label1.TabIndex = 30;
             this.label1.Text = "Update Data Mahasiswa";
             // 
@@ -178,6 +193,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.btn_back);

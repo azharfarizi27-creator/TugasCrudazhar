@@ -23,10 +23,11 @@ namespace SistemInformsi
             InitializeComponent();
         }
 
+       
+
         private void Form1_Load(object sender, EventArgs e)
         {
             showTable(); //dipanggil di sini supaya saat form tampil, langsung muncul data barang di tabel
-
         }
 
         bool showTable() //ambil dr db and show in dgv
@@ -83,9 +84,10 @@ namespace SistemInformsi
             MessageBox.Show("Data mahasiswa berhasil dihapus");
         }
 
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
 
-      
-        
+        }
     }
 
 

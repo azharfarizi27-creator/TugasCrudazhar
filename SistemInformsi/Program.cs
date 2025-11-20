@@ -12,6 +12,7 @@ namespace SistemInformsi
         /// <summary>
         /// The main entry point for the application.
         /// </summary>
+        /// azhar
         [STAThread]
         static void Main()
         {
